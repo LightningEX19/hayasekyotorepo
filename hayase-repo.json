@@ -1,0 +1,49 @@
+{
+  "name": "hayase-clean-repo",
+  "description": "Stable public anime torrent sources for Hayase",
+  "version": "1.0.0",
+  "extensions": [
+    {
+      "name": "Nyaa",
+      "description": "Nyaa.si anime torrent index",
+      "version": "1.0.0",
+      "author": "community",
+      "js": "https://raw.githubusercontent.com/vebb374/hayase-extensions/main/nyaa/extension.js"
+    },
+    {
+      "name": "AnimeTosho",
+      "description": "AnimeTosho torrent aggregator",
+      "version": "1.0.0",
+      "author": "community",
+      "js": "https://raw.githubusercontent.com/vebb374/hayase-extensions/main/animetosho/extension.js"
+    },
+    {
+      "name": "TokyoTosho",
+      "description": "TokyoTosho anime torrent index",
+      "version": "1.0.0",
+      "author": "community",
+      "js": "https://raw.githubusercontent.com/community-hayase/extensions/main/tokyotosho/extension.js"
+    },
+    {
+      "name": "SubsPlease",
+      "description": "SubsPlease anime release torrents",
+      "version": "1.0.0",
+      "author": "community",
+      "js": "https://raw.githubusercontent.com/community-hayase/extensions/main/subsplease/extension.js"
+    },
+    {
+      "name": "AniDex",
+      "description": "AniDex anime torrent tracker",
+      "version": "1.0.0",
+      "author": "community",
+      "js": "https://raw.githubusercontent.com/community-hayase/extensions/main/anidex/extension.js"
+    },
+    {
+      "name": "SeaDex",
+      "description": "SeaDex curated anime torrents",
+      "version": "1.0.0",
+      "author": "community",
+      "js": "https://raw.githubusercontent.com/community-hayase/extensions/main/seadex/extension.js"
+    }
+  ]
+}
